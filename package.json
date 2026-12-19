@@ -1,0 +1,16 @@
+{
+  "name": "rax-email-worker",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Cloudflare Email Routing Worker for RAX: forwards info@raxbd.com to Gmail and posts signed visitor replies to the RAX website inbound webhook.",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "tail": "wrangler tail",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "wrangler": "^4.176.0"
+  }
+}

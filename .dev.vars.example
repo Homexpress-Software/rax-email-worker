@@ -1,0 +1,9 @@
+# Local-only values for `wrangler dev`. Copy to `.dev.vars` and never commit `.dev.vars`.
+
+# Required for the dashboard webhook. Use a long random value and store the
+# same value as INBOUND_EMAIL_SECRET on the RAX website (Production env).
+INBOUND_EMAIL_SECRET="replace-with-long-random-secret"
+
+# Optional local overrides (defaults are in wrangler.toml):
+# FORWARD_TO="raxcorpbd@gmail.com"
+# INBOUND_WEBHOOK_URL="https://www.raxbd.com/api/inbound/email"

@@ -1,0 +1,15 @@
+name = "rax-email-worker"
+main = "src/index.js"
+compatibility_date = "2026-12-20"
+# Email Routing Workers are invoked by the Email Routing rule, not a public URL.
+workers_dev = false
+
+# Non-secret configuration. Override in the Cloudflare dashboard if needed.
+[vars]
+FORWARD_TO = "raxcorpbd@gmail.com"
+INBOUND_WEBHOOK_URL = "https://www.raxbd.com/api/inbound/email"
+
+# NEVER put INBOUND_EMAIL_SECRET in [vars] or commit it to git.
+# Store it as a Worker secret instead (same value as INBOUND_EMAIL_SECRET on the
+# RAX website):
+#   npx wrangler secret put INBOUND_EMAIL_SECRET
