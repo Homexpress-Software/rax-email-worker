@@ -1,6 +1,6 @@
 name = "rax-email-worker"
 main = "src/index.js"
-compatibility_date = "2026-12-20"
+compatibility_date = "2026-12-17"
 # Email Routing Workers are invoked by the Email Routing rule, not a public URL.
 workers_dev = false
 

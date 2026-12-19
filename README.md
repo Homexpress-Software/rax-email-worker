@@ -56,7 +56,7 @@ Non-secret defaults live in `wrangler.toml`:
 ```toml
 name = "rax-email-worker"
 main = "src/index.js"
-compatibility_date = "2026-12-20"
+compatibility_date = "2026-12-17"
 workers_dev = false
 
 [vars]
